@@ -112,14 +112,14 @@
       "mon": 323
     },
     "eGovFramework/egovframe-vscode-initializr": {
-      "exp": 14400,
+      "exp": 16800,
       "caught": true,
       "species": 299,
       "stars": 9,
-      "commits": 4,
+      "commits": 8,
       "merges": 4,
       "alive": true,
-      "level": 24,
+      "level": 25,
       "mon": 299
     },
     "wantaekchoi/homebrew-tap": {
@@ -1108,7 +1108,7 @@
   "trainer": {
     "grassExp": 28150
   },
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-11-28",
   "exp": {
     "commitOwn": 250,
     "commitExternal": 600,
