@@ -233,11 +233,11 @@
       "mon": 438
     },
     "wantaekchoi/wantaekchoi.github.io": {
-      "exp": 3500,
+      "exp": 3750,
       "caught": true,
       "species": 163,
       "stars": 1,
-      "commits": 14,
+      "commits": 15,
       "merges": 0,
       "alive": true,
       "level": 15,
@@ -1106,9 +1106,9 @@
     }
   },
   "trainer": {
-    "grassExp": 28050
+    "grassExp": 28150
   },
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "exp": {
     "commitOwn": 250,
     "commitExternal": 600,
