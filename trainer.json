@@ -646,7 +646,7 @@
       "stars": 138,
       "commits": 0,
       "merges": 0,
-      "alive": true,
+      "alive": false,
       "level": 1,
       "mon": 456
     },
@@ -668,7 +668,7 @@
       "stars": 3022,
       "commits": 0,
       "merges": 0,
-      "alive": true,
+      "alive": false,
       "level": 1,
       "mon": 532
     },
@@ -679,7 +679,7 @@
       "stars": 1063,
       "commits": 0,
       "merges": 0,
-      "alive": true,
+      "alive": false,
       "level": 1,
       "mon": 878
     },
@@ -690,7 +690,7 @@
       "stars": 3588,
       "commits": 0,
       "merges": 0,
-      "alive": true,
+      "alive": false,
       "level": 1,
       "mon": 759
     },
@@ -701,7 +701,7 @@
       "stars": 538,
       "commits": 0,
       "merges": 0,
-      "alive": true,
+      "alive": false,
       "level": 1,
       "mon": 177
     },
@@ -734,7 +734,7 @@
       "stars": 957,
       "commits": 0,
       "merges": 0,
-      "alive": true,
+      "alive": false,
       "level": 1,
       "mon": 58
     }
@@ -1106,9 +1106,9 @@
     }
   },
   "trainer": {
-    "grassExp": 28150
+    "grassExp": 28600
   },
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "exp": {
     "commitOwn": 250,
     "commitExternal": 600,
