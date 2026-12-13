@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      # v1.3.0 adds the badge input; back to @v1 once that tag points there
-      - uses: wantaekchoi/pokerepo@8a0cde0d8081d69d77868644a9c8bdebbaee640d
+      - uses: wantaekchoi/pokerepo@v1
         with:
+          readme: ""
           badge: pokerepo-badge.json
