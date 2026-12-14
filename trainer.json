@@ -156,14 +156,14 @@
       "mon": 420
     },
     "wantaekchoi/pokerepo": {
-      "exp": 2500,
+      "exp": 2750,
       "caught": true,
       "species": 837,
       "stars": 1,
-      "commits": 10,
+      "commits": 11,
       "merges": 0,
       "alive": true,
-      "level": 15,
+      "level": 16,
       "mon": 837
     },
     "pagefaultgames/pokerogue": {
@@ -1106,9 +1106,9 @@
     }
   },
   "trainer": {
-    "grassExp": 30500
+    "grassExp": 30600
   },
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "exp": {
     "commitOwn": 250,
     "commitExternal": 600,
