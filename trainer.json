@@ -57,12 +57,12 @@
       "mon": 520
     },
     "eGovFramework/egovframe-common-components": {
-      "exp": 498000,
+      "exp": 501600,
       "caught": true,
       "species": 165,
       "stars": 76,
-      "commits": 165,
-      "merges": 133,
+      "commits": 166,
+      "merges": 134,
       "alive": true,
       "level": 85,
       "mon": 166
@@ -1106,9 +1106,9 @@
     }
   },
   "trainer": {
-    "grassExp": 30600
+    "grassExp": 30850
   },
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "exp": {
     "commitOwn": 250,
     "commitExternal": 600,
