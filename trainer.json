@@ -57,14 +57,14 @@
       "mon": 520
     },
     "eGovFramework/egovframe-common-components": {
-      "exp": 501600,
+      "exp": 519600,
       "caught": true,
       "species": 165,
       "stars": 76,
-      "commits": 166,
-      "merges": 134,
+      "commits": 171,
+      "merges": 139,
       "alive": true,
-      "level": 85,
+      "level": 86,
       "mon": 166
     },
     "eGovFramework/egovframe-msa-common-components": {
@@ -120,7 +120,7 @@
       "merges": 4,
       "alive": false,
       "level": 25,
-      "mon": 299
+      "mon": 476
     },
     "wantaekchoi/homebrew-tap": {
       "exp": 250,
@@ -156,14 +156,14 @@
       "mon": 420
     },
     "wantaekchoi/pokerepo": {
-      "exp": 2750,
+      "exp": 3300,
       "caught": true,
       "species": 837,
       "stars": 1,
-      "commits": 11,
-      "merges": 0,
+      "commits": 12,
+      "merges": 1,
       "alive": true,
-      "level": 16,
+      "level": 17,
       "mon": 837
     },
     "pagefaultgames/pokerogue": {
@@ -340,7 +340,7 @@
       "merges": 4,
       "alive": true,
       "level": 20,
-      "mon": 349
+      "mon": 350
     },
     "pedrorito/ChatGPTSlackBot": {
       "exp": 3600,
@@ -904,6 +904,10 @@
       "seen": true,
       "caught": true
     },
+    "350": {
+      "seen": true,
+      "caught": true
+    },
     "353": {
       "seen": true,
       "caught": false
@@ -949,6 +953,10 @@
       "caught": false
     },
     "458": {
+      "seen": true,
+      "caught": true
+    },
+    "476": {
       "seen": true,
       "caught": true
     },
@@ -1106,9 +1114,9 @@
     }
   },
   "trainer": {
-    "grassExp": 30850
+    "grassExp": 31350
   },
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "exp": {
     "commitOwn": 250,
     "commitExternal": 600,
