@@ -134,12 +134,12 @@
       "mon": 325
     },
     "wantaekchoi/kbotop": {
-      "exp": 17750,
+      "exp": 18800,
       "caught": true,
       "species": 270,
       "stars": 4,
-      "commits": 71,
-      "merges": 0,
+      "commits": 74,
+      "merges": 1,
       "alive": true,
       "level": 28,
       "mon": 272
@@ -1114,7 +1114,7 @@
     }
   },
   "trainer": {
-    "grassExp": 31450
+    "grassExp": 31550
   },
   "updatedAt": "2026-12-19",
   "exp": {
