@@ -737,6 +737,17 @@
       "alive": false,
       "level": 1,
       "mon": 58
+    },
+    "wantaekchoi/smalltv-kit": {
+      "exp": 1500,
+      "caught": true,
+      "species": 343,
+      "stars": 0,
+      "commits": 6,
+      "merges": 0,
+      "alive": true,
+      "level": 11,
+      "mon": 343
     }
   },
   "dex": {
@@ -897,6 +908,10 @@
       "caught": true
     },
     "333": {
+      "seen": true,
+      "caught": true
+    },
+    "343": {
       "seen": true,
       "caught": true
     },
@@ -1114,9 +1129,9 @@
     }
   },
   "trainer": {
-    "grassExp": 31550
+    "grassExp": 31950
   },
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-21",
   "exp": {
     "commitOwn": 250,
     "commitExternal": 600,
