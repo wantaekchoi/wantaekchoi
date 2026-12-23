@@ -563,14 +563,14 @@
       "mon": 529
     },
     "wantaekchoi/scan-walk": {
-      "exp": 5750,
+      "exp": 7500,
       "caught": true,
       "species": 509,
       "stars": 0,
-      "commits": 23,
+      "commits": 30,
       "merges": 0,
       "alive": true,
-      "level": 17,
+      "level": 19,
       "mon": 509
     },
     "flow-php/flow": {
@@ -739,15 +739,37 @@
       "mon": 58
     },
     "wantaekchoi/smalltv-kit": {
-      "exp": 6500,
+      "exp": 12250,
       "caught": true,
       "species": 343,
       "stars": 0,
-      "commits": 26,
+      "commits": 49,
       "merges": 0,
       "alive": true,
-      "level": 18,
+      "level": 23,
       "mon": 343
+    },
+    "hyperledger/fabric": {
+      "exp": 0,
+      "caught": false,
+      "species": 236,
+      "stars": 16803,
+      "commits": 0,
+      "merges": 0,
+      "alive": true,
+      "level": 1,
+      "mon": 236
+    },
+    "giovi321/smalltv-mod": {
+      "exp": 3600,
+      "caught": true,
+      "species": 522,
+      "stars": 230,
+      "commits": 1,
+      "merges": 1,
+      "alive": true,
+      "level": 15,
+      "mon": 522
     }
   },
   "dex": {
@@ -834,6 +856,10 @@
     "191": {
       "seen": true,
       "caught": true
+    },
+    "236": {
+      "seen": true,
+      "caught": false
     },
     "238": {
       "seen": true,
@@ -1007,6 +1033,10 @@
       "seen": true,
       "caught": true
     },
+    "522": {
+      "seen": true,
+      "caught": true
+    },
     "524": {
       "seen": true,
       "caught": true
@@ -1129,9 +1159,9 @@
     }
   },
   "trainer": {
-    "grassExp": 33000
+    "grassExp": 32100
   },
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "exp": {
     "commitOwn": 250,
     "commitExternal": 600,
