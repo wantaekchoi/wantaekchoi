@@ -13,11 +13,11 @@
       "mon": 454
     },
     "wantaekchoi/detect": {
-      "exp": 1750,
+      "exp": 2000,
       "caught": true,
       "species": 736,
       "stars": 0,
-      "commits": 7,
+      "commits": 8,
       "merges": 0,
       "alive": true,
       "level": 12,
@@ -134,11 +134,11 @@
       "mon": 325
     },
     "wantaekchoi/kbotop": {
-      "exp": 18800,
+      "exp": 19050,
       "caught": true,
       "species": 270,
       "stars": 4,
-      "commits": 74,
+      "commits": 75,
       "merges": 1,
       "alive": true,
       "level": 28,
@@ -156,11 +156,11 @@
       "mon": 420
     },
     "wantaekchoi/pokerepo": {
-      "exp": 3300,
+      "exp": 3550,
       "caught": true,
       "species": 837,
       "stars": 1,
-      "commits": 12,
+      "commits": 13,
       "merges": 1,
       "alive": true,
       "level": 17,
@@ -178,11 +178,11 @@
       "mon": 744
     },
     "wantaekchoi/spawn-point": {
-      "exp": 5000,
+      "exp": 5250,
       "caught": true,
       "species": 290,
       "stars": 2,
-      "commits": 20,
+      "commits": 21,
       "merges": 0,
       "alive": true,
       "level": 14,
@@ -211,11 +211,11 @@
       "mon": 458
     },
     "wantaekchoi/vc-verifier": {
-      "exp": 1000,
+      "exp": 1250,
       "caught": true,
       "species": 406,
       "stars": 0,
-      "commits": 4,
+      "commits": 5,
       "merges": 0,
       "alive": true,
       "level": 12,
@@ -233,22 +233,22 @@
       "mon": 438
     },
     "wantaekchoi/wantaekchoi.github.io": {
-      "exp": 3750,
+      "exp": 4000,
       "caught": true,
       "species": 163,
       "stars": 1,
-      "commits": 15,
+      "commits": 16,
       "merges": 0,
       "alive": true,
       "level": 15,
       "mon": 163
     },
     "wantaekchoi/watch": {
-      "exp": 3250,
+      "exp": 3500,
       "caught": true,
       "species": 506,
       "stars": 2,
-      "commits": 13,
+      "commits": 14,
       "merges": 0,
       "alive": true,
       "level": 17,
@@ -369,7 +369,7 @@
       "caught": true,
       "species": 582,
       "stars": 0,
-      "commits": 12,
+      "commits": 13,
       "merges": 0,
       "alive": true,
       "level": 15,
@@ -563,11 +563,11 @@
       "mon": 529
     },
     "wantaekchoi/scan-walk": {
-      "exp": 7500,
+      "exp": 7750,
       "caught": true,
       "species": 509,
       "stars": 0,
-      "commits": 30,
+      "commits": 31,
       "merges": 0,
       "alive": true,
       "level": 19,
@@ -651,15 +651,15 @@
       "mon": 456
     },
     "wantaekchoi/review-proof-prs": {
-      "exp": 250,
+      "exp": 500,
       "caught": true,
       "species": 10,
       "stars": 0,
-      "commits": 1,
+      "commits": 2,
       "merges": 0,
       "alive": true,
-      "level": 6,
-      "mon": 10
+      "level": 7,
+      "mon": 11
     },
     "dittofeed/dittofeed": {
       "exp": 0,
@@ -739,14 +739,14 @@
       "mon": 58
     },
     "wantaekchoi/smalltv-kit": {
-      "exp": 12500,
+      "exp": 14500,
       "caught": true,
       "species": 343,
       "stars": 0,
-      "commits": 50,
+      "commits": 58,
       "merges": 0,
       "alive": true,
-      "level": 23,
+      "level": 24,
       "mon": 343
     },
     "hyperledger/fabric": {
@@ -770,10 +770,25 @@
       "alive": true,
       "level": 15,
       "mon": 522
+    },
+    "wantaekchoi/3d-scan-textbook": {
+      "exp": 5000,
+      "caught": true,
+      "species": 300,
+      "stars": 0,
+      "commits": 20,
+      "merges": 0,
+      "alive": true,
+      "level": 18,
+      "mon": 300
     }
   },
   "dex": {
     "10": {
+      "seen": true,
+      "caught": true
+    },
+    "11": {
       "seen": true,
       "caught": true
     },
@@ -906,6 +921,10 @@
       "caught": true
     },
     "299": {
+      "seen": true,
+      "caught": true
+    },
+    "300": {
       "seen": true,
       "caught": true
     },
@@ -1159,9 +1178,9 @@
     }
   },
   "trainer": {
-    "grassExp": 32450
+    "grassExp": 33250
   },
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "exp": {
     "commitOwn": 250,
     "commitExternal": 600,
