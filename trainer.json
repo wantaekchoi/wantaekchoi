@@ -739,14 +739,14 @@
       "mon": 58
     },
     "wantaekchoi/smalltv-kit": {
-      "exp": 14500,
+      "exp": 16750,
       "caught": true,
       "species": 343,
       "stars": 0,
-      "commits": 58,
+      "commits": 67,
       "merges": 0,
       "alive": true,
-      "level": 24,
+      "level": 25,
       "mon": 343
     },
     "hyperledger/fabric": {
@@ -772,15 +772,26 @@
       "mon": 522
     },
     "wantaekchoi/3d-scan-textbook": {
-      "exp": 5000,
+      "exp": 6250,
       "caught": true,
       "species": 300,
       "stars": 0,
-      "commits": 20,
+      "commits": 25,
       "merges": 0,
       "alive": true,
-      "level": 18,
+      "level": 19,
       "mon": 300
+    },
+    "wantaekchoi/rendered-universe": {
+      "exp": 1750,
+      "caught": true,
+      "species": 572,
+      "stars": 0,
+      "commits": 7,
+      "merges": 0,
+      "alive": true,
+      "level": 12,
+      "mon": 572
     }
   },
   "dex": {
@@ -1088,6 +1099,10 @@
       "seen": true,
       "caught": true
     },
+    "572": {
+      "seen": true,
+      "caught": true
+    },
     "582": {
       "seen": true,
       "caught": true
@@ -1178,9 +1193,9 @@
     }
   },
   "trainer": {
-    "grassExp": 33250
+    "grassExp": 33600
   },
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "exp": {
     "commitOwn": 250,
     "commitExternal": 600,
