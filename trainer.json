@@ -783,14 +783,14 @@
       "mon": 300
     },
     "wantaekchoi/rendered-universe": {
-      "exp": 1750,
+      "exp": 2750,
       "caught": true,
       "species": 572,
       "stars": 0,
-      "commits": 7,
+      "commits": 11,
       "merges": 0,
       "alive": true,
-      "level": 12,
+      "level": 15,
       "mon": 572
     }
   },
@@ -1193,9 +1193,9 @@
     }
   },
   "trainer": {
-    "grassExp": 33600
+    "grassExp": 34200
   },
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "exp": {
     "commitOwn": 250,
     "commitExternal": 600,
