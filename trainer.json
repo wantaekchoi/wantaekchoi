@@ -772,14 +772,14 @@
       "mon": 522
     },
     "wantaekchoi/3d-scan-textbook": {
-      "exp": 6250,
+      "exp": 6750,
       "caught": true,
       "species": 300,
       "stars": 0,
-      "commits": 25,
+      "commits": 27,
       "merges": 0,
       "alive": true,
-      "level": 19,
+      "level": 20,
       "mon": 300
     },
     "wantaekchoi/rendered-universe": {
@@ -1193,9 +1193,9 @@
     }
   },
   "trainer": {
-    "grassExp": 34750
+    "grassExp": 35800
   },
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "exp": {
     "commitOwn": 250,
     "commitExternal": 600,
